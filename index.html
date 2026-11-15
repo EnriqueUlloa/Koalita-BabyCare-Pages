@@ -345,12 +345,12 @@
             es: {
                 tabName: "Política de Privacidad",
                 title: "Política de Privacidad",
-                updated: "Koalita BabyCare by Onze Solutions • Última actualización: 1 de octubre de 2026",
+                updated: "Koalita BabyCare by Onze Solutions • Última actualización: 14 de noviembre de 2026",
                 bannerType: "info",
-                banner: "<strong>Privacidad Pediátrica Garantizada:</strong> Diseñamos Koalita BabyCare bajo el principio de que los datos biométricos y médicos de tu bebé pertenecen exclusivamente a tu familia. Cumplimos con las normativas COPPA y GDPR-K.",
+                banner: "<strong>Los datos de tu bebé son de tu familia:</strong> Diseñamos Koalita BabyCare para que la información de salud y desarrollo de tu bebé se use solo para ayudar a tu familia a cuidarlo. Nunca la vendemos ni la usamos para publicidad.",
                 highlights: [
                     { icon: "🔒", title: "100% Offline-First", desc: "Tus registros se guardan primariamente en tu dispositivo local" },
-                    { icon: "🛡️", title: "Cumple con COPPA", desc: "Diseñado para padres y tutores legales adultos (18+)" },
+                    { icon: "🛡️", title: "Solo para adultos (18+)", desc: "Diseñado para padres, madres y tutores legales adultos" },
                     { icon: "☁️", title: "Cifrado AES-256", desc: "Transmisión y almacenamiento seguro en Google Firebase" },
                     { icon: "🚫", title: "Sin Venta de Datos", desc: "Jamás vendemos tus datos; sin anuncios ni rastreo publicitario" }
                 ],
@@ -373,12 +373,12 @@
                     {
                         icon: "☁️",
                         title: "3. Sincronización Familiar en la Nube (Opcional)",
-                        text: "Si los padres deciden habilitar la sincronización entre cuidadores, la información se transmite y almacena en Google Cloud / Firebase Firestore mediante canales cifrados TLS en tránsito y cifrado estándar AES-256 en reposo. El acceso está estrictamente protegido y solo miembros con el Código de Familia único o código QR generado por el administrador pueden visualizar los datos."
+                        text: "Si los padres deciden habilitar la sincronización entre cuidadores, la información se transmite y almacena en Google Cloud / Firebase Firestore mediante canales cifrados TLS en tránsito y cifrado estándar AES-256 en reposo. El acceso está estrictamente protegido y solo miembros con el Código de Familia único o código QR generado por el administrador pueden visualizar los datos. Cuando un cuidador guarda un registro, los demás reciben una notificación con un resumen breve (por ejemplo, el tipo de registro y el nombre del bebé)."
                     },
                     {
                         icon: "🛡️",
-                        title: "4. Protección Infantil (COPPA & GDPR-K)",
-                        text: "Koalita BabyCare está dirigida y comercializada estrictamente a padres de familia, tutores legales y cuidadores adultos. No recopilamos conscientemente información personal directamente de niños menores de 13 años. Toda la información es introducida voluntariamente por adultos a cargo del cuidado del menor."
+                        title: "4. Protección de los Datos del Bebé",
+                        text: "Koalita BabyCare está dirigida estrictamente a padres, madres, tutores legales y cuidadores adultos. No recopilamos información personal directamente de niños: todos los datos del bebé los introduce voluntariamente el adulto a cargo de su cuidado, que es quien da su consentimiento para que los tratemos. Usamos esos datos únicamente en el mejor interés del bebé, para ayudar a su familia a cuidarlo, y nunca para publicidad ni para crear perfiles comerciales."
                     },
                     {
                         icon: "🔒",
@@ -408,21 +408,62 @@
                         text: "El usuario mantiene pleno control de sus registros en todo momento. Desde la sección de Ajustes, cualquier usuario puede editar, exportar o <strong>eliminar de forma permanente</strong> el perfil de su bebé, el historial de registros o la cuenta familiar completa. Al eliminar tu cuenta solo se conservan los registros de compra que Google Play mantiene conforme a sus propias políticas y la huella de la prueba gratuita descrita en la sección 6. Para conocer el procedimiento detallado web o solicitar la eliminación sin tener la app instalada, visita la pestaña 'Eliminación de Cuenta'."
                     },
                     {
+                        icon: "⚖️",
+                        title: "8. Responsable, Finalidades y Bases Legales",
+                        text: "El responsable del tratamiento de tus datos es Onze Solutions, desarrollador de Koalita BabyCare, con domicilio en México. Sus datos de contacto completos aparecen en la ficha de Koalita BabyCare en Google Play. Tratamos los datos solo para estas finalidades y con estas bases legales:",
+                        list: [
+                            "<strong>Prestar el servicio que pediste</strong> (cuenta, sincronización familiar, recordatorios, notificaciones entre cuidadores y el plan Premium): ejecución del contrato que aceptas al usar la app.",
+                            "<strong>Datos de salud y desarrollo del bebé</strong> (tomas, sueño, pañales, temperatura, síntomas, medicamentos, vacunas y medidas): tu consentimiento como padre, madre o tutor legal, que das al registrar a tu bebé y aceptar esta Política. Puedes retirarlo en cualquier momento eliminando esos datos o tu cuenta.",
+                            "<strong>Informes técnicos de fallos y prevención del uso repetido de la prueba gratuita:</strong> nuestro interés legítimo en mantener la app estable y evitar abusos, sin incluir los registros del bebé.",
+                            "<strong>Registros de compra:</strong> cumplimiento de obligaciones legales y fiscales, a través de Google Play."
+                        ]
+                    },
+                    {
+                        icon: "🌎",
+                        title: "9. Transferencia Internacional de Datos",
+                        text: "Nuestros proveedores (Google Firebase, Google Play y RevenueCat) procesan los datos en servidores ubicados principalmente en Estados Unidos y, en su caso, en otros países donde operan. Por eso, si usas la app desde otro país, tus datos se transfieren fuera de él. Elegimos proveedores que aplican cifrado, controles de acceso y garantías contractuales de protección de datos, y solo les compartimos lo necesario para prestar el servicio descrito en la sección 6."
+                    },
+                    {
+                        icon: "⏳",
+                        title: "10. Conservación de los Datos",
+                        text: "Conservamos tus datos mientras tu cuenta o tu familia estén activas. Si eliminas un registro, el perfil de un bebé o tu cuenta, los borramos de la nube y del dispositivo, salvo los registros de compra que Google Play conserva según sus políticas y la huella de la prueba gratuita descrita en la sección 6. Los informes técnicos de fallos se eliminan automáticamente según los plazos de Firebase Crashlytics."
+                    },
+                    {
+                        icon: "🧾",
+                        title: "11. Tus Derechos",
+                        text: "Según la ley de tu país (por ejemplo, la LFPDPPP en México o la LGPD en Brasil), puedes pedirnos en cualquier momento:",
+                        list: [
+                            "Confirmar si tratamos tus datos y acceder a ellos.",
+                            "Corregir datos incompletos, inexactos o desactualizados.",
+                            "Eliminar, anonimizar o bloquear datos innecesarios o tratados sin base legal.",
+                            "Recibir una copia de tus datos en un formato que puedas llevar a otro servicio (portabilidad). Desde Ajustes ya puedes exportarlos en CSV y PDF.",
+                            "Saber con qué proveedores compartimos tus datos (sección 6).",
+                            "Retirar tu consentimiento y conocer las consecuencias de no darlo: sin los datos del bebé, la app no puede llevar su registro.",
+                            "Oponerte a un tratamiento que no cumpla con la ley.",
+                            "Presentar una queja ante la autoridad de protección de datos de tu país (por ejemplo, la ANPD en Brasil)."
+                        ]
+                    },
+                    {
+                        icon: "🔄",
+                        title: "12. Cambios a esta Política",
+                        text: "Si cambiamos esta Política, actualizaremos la fecha de arriba y, si el cambio es importante, te avisaremos dentro de la app antes de que entre en vigor."
+                    },
+                    {
                         icon: "✉️",
-                        title: "8. Contacto y Consultas",
-                        text: "Para cualquier pregunta, aclaración o solicitud relacionada con tus derechos de privacidad o el tratamiento de tus datos, puedes contactar a nuestro equipo en: <strong>support.koalitababycare@gmail.com</strong>"
+                        title: "13. Contacto y Encargado de Datos",
+                        text: "Para ejercer tus derechos o para cualquier pregunta sobre el tratamiento de tus datos, escribe a nuestro canal de privacidad, que atiende también las funciones de encargado de protección de datos: <strong>support.koalitababycare@gmail.com</strong>. Respondemos en un plazo máximo de 15 días."
                     }
                 ]
             },
             en: {
                 tabName: "Privacy Policy",
                 title: "Privacy Policy",
-                updated: "Koalita BabyCare by Onze Solutions • Last updated: October 1, 2026",
+                updated: "Koalita BabyCare by Onze Solutions • Last updated: November 14, 2026",
                 bannerType: "info",
-                banner: "<strong>Guaranteed Pediatric Privacy:</strong> We designed Koalita BabyCare under the foundational principle that your baby's biometric and health data belongs exclusively to your family. Compliant with COPPA and GDPR-K.",
+                banner: "<strong>Your baby's data belongs to your family:</strong> We designed Koalita BabyCare so that your baby's health and development information is used only to help your family care for them. We never sell it or use it for advertising.",
                 highlights: [
                     { icon: "🔒", title: "100% Offline-First", desc: "Your records are primarily stored locally on your device" },
-                    { icon: "🛡️", title: "COPPA Compliant", desc: "Designed strictly for adult parents and legal guardians (18+)" },
+                    { icon: "🛡️", title: "Adults Only (18+)", desc: "Designed for adult parents and legal guardians" },
                     { icon: "☁️", title: "AES-256 Encrypted", desc: "Secure cloud transmission & storage via Google Firebase" },
                     { icon: "🚫", title: "Zero Data Selling", desc: "We never sell your data; no ads or ad tracking" }
                 ],
@@ -445,12 +486,12 @@
                     {
                         icon: "☁️",
                         title: "3. Encrypted Family Cloud Sync (Optional)",
-                        text: "If caregivers choose to enable family synchronization, records are transferred and hosted on Google Cloud / Firebase Firestore using TLS encryption in transit and AES-256 encryption at rest. Access is strictly compartmentalized; only authorized members with your unique Family Code or QR code can view the records."
+                        text: "If caregivers choose to enable family synchronization, records are transferred and hosted on Google Cloud / Firebase Firestore using TLS encryption in transit and AES-256 encryption at rest. Access is strictly compartmentalized; only authorized members with your unique Family Code or QR code can view the records. When a caregiver saves a log, the others receive a notification with a short summary (for example, the type of log and the baby's name)."
                     },
                     {
                         icon: "🛡️",
-                        title: "4. Child Privacy Protection (COPPA & GDPR-K)",
-                        text: "Koalita BabyCare is strictly intended for and marketed to adult parents and legal guardians. The app does not knowingly collect personal information directly from children under 13 years of age. All data is conscientiously entered by adult caregivers.",
+                        title: "4. Protecting Your Baby's Data",
+                        text: "Koalita BabyCare is intended strictly for adult parents, legal guardians and caregivers. We do not collect personal information directly from children: all of the baby's data is entered voluntarily by the adult caring for them, who gives consent for us to process it. We use that data only in the baby's best interest, to help their family care for them, and never for advertising or commercial profiling."
                     },
                     {
                         icon: "🔒",
@@ -480,21 +521,62 @@
                         text: "You maintain total ownership of your records at all times. From the Settings screen, you can modify, export, or <strong>permanently delete</strong> baby profiles, daily logs, or your entire family account. When you delete your account, the only records kept are the purchase records Google Play retains under its own policies and the free-trial fingerprint described in section 6. For direct web deletion requests, please see the 'Account Deletion' tab."
                     },
                     {
+                        icon: "⚖️",
+                        title: "8. Controller, Purposes & Legal Bases",
+                        text: "The controller of your data is Onze Solutions, developer of Koalita BabyCare, based in Mexico. Its full contact details are shown on the Koalita BabyCare listing on Google Play. We process data only for these purposes and on these legal bases:",
+                        list: [
+                            "<strong>Providing the service you asked for</strong> (account, family sync, reminders, notifications between caregivers and the Premium plan): performance of the agreement you accept by using the app.",
+                            "<strong>Your baby's health and development data</strong> (feeds, sleep, diapers, temperature, symptoms, medications, vaccines and measurements): your consent as parent or legal guardian, given when you register your baby and accept this Policy. You can withdraw it at any time by deleting that data or your account.",
+                            "<strong>Technical crash reports and preventing repeated use of the free trial:</strong> our legitimate interest in keeping the app stable and preventing abuse, without including your baby's records.",
+                            "<strong>Purchase records:</strong> compliance with legal and tax obligations, through Google Play."
+                        ]
+                    },
+                    {
+                        icon: "🌎",
+                        title: "9. International Data Transfers",
+                        text: "Our providers (Google Firebase, Google Play and RevenueCat) process data on servers located mainly in the United States and, where applicable, in other countries where they operate. So if you use the app from another country, your data is transferred outside it. We choose providers that apply encryption, access controls and contractual data protection safeguards, and we share with them only what is needed to provide the service described in section 6."
+                    },
+                    {
+                        icon: "⏳",
+                        title: "10. Data Retention",
+                        text: "We keep your data while your account or family is active. If you delete a log, a baby profile or your account, we erase it from the cloud and from the device, except for the purchase records Google Play keeps under its own policies and the free-trial fingerprint described in section 6. Technical crash reports are deleted automatically according to Firebase Crashlytics retention periods."
+                    },
+                    {
+                        icon: "🧾",
+                        title: "11. Your Rights",
+                        text: "Under the law of your country (for example, Mexico's LFPDPPP or Brazil's LGPD), you can ask us at any time to:",
+                        list: [
+                            "Confirm whether we process your data and give you access to it.",
+                            "Correct incomplete, inaccurate or outdated data.",
+                            "Delete, anonymize or block data that is unnecessary or processed without a legal basis.",
+                            "Give you a copy of your data in a format you can take to another service (portability). You can already export it as CSV and PDF from Settings.",
+                            "Tell you which providers we share your data with (section 6).",
+                            "Withdraw your consent, and explain the consequences of not giving it: without your baby's data, the app cannot keep their log.",
+                            "Object to processing that does not comply with the law.",
+                            "File a complaint with the data protection authority in your country (for example, the ANPD in Brazil)."
+                        ]
+                    },
+                    {
+                        icon: "🔄",
+                        title: "12. Changes to This Policy",
+                        text: "If we change this Policy, we will update the date above and, if the change is significant, we will let you know inside the app before it takes effect."
+                    },
+                    {
                         icon: "✉️",
-                        title: "8. Contact Us",
-                        text: "If you have any questions or requests regarding this Privacy Policy or your data protection rights, please reach out to our team at: <strong>support.koalitababycare@gmail.com</strong>"
+                        title: "13. Contact & Data Protection Officer",
+                        text: "To exercise your rights or ask any question about how we process your data, write to our privacy channel, which also handles the duties of data protection officer: <strong>support.koalitababycare@gmail.com</strong>. We reply within 15 days at most."
                     }
                 ]
             },
             pt: {
                 tabName: "Política de Privacidade",
                 title: "Política de Privacidade",
-                updated: "Koalita BabyCare by Onze Solutions • Última atualização: 1º de outubro de 2026",
+                updated: "Koalita BabyCare by Onze Solutions • Última atualização: 14 de novembro de 2026",
                 bannerType: "info",
-                banner: "<strong>Privacidade Pediátrica Garantida:</strong> Criamos o Koalita BabyCare com o princípio de que os dados de saúde e as medidas do seu bebê pertencem somente à sua família. Seguimos as normas COPPA e GDPR-K.",
+                banner: "<strong>Os dados do seu bebê são da sua família:</strong> Criamos o Koalita BabyCare para que as informações de saúde e desenvolvimento do seu bebê sejam usadas somente para ajudar a sua família a cuidar dele. Nunca as vendemos nem as usamos para publicidade.",
                 highlights: [
                     { icon: "🔒", title: "100% Offline-First", desc: "Seus registros ficam principalmente no seu próprio aparelho" },
-                    { icon: "🛡️", title: "De acordo com a COPPA", desc: "Feito para pais e responsáveis legais adultos (18+)" },
+                    { icon: "🛡️", title: "Somente para adultos (18+)", desc: "Feito para pais, mães e responsáveis legais adultos" },
                     { icon: "☁️", title: "Criptografia AES-256", desc: "Envio e armazenamento seguros no Google Firebase" },
                     { icon: "🚫", title: "Nenhuma Venda de Dados", desc: "Nunca vendemos seus dados; sem anúncios nem rastreamento publicitário" }
                 ],
@@ -517,12 +599,12 @@
                     {
                         icon: "☁️",
                         title: "3. Sincronização da Família na Nuvem (Opcional)",
-                        text: "Se os pais decidirem ativar a sincronização entre cuidadores, as informações são enviadas e guardadas no Google Cloud / Firebase Firestore, com criptografia TLS durante o envio e AES-256 no armazenamento. O acesso é protegido: só os integrantes com o Código da Família ou o QR Code gerado pelo administrador podem ver os dados."
+                        text: "Se os pais decidirem ativar a sincronização entre cuidadores, as informações são enviadas e guardadas no Google Cloud / Firebase Firestore, com criptografia TLS durante o envio e AES-256 no armazenamento. O acesso é protegido: só os integrantes com o Código da Família ou o QR Code gerado pelo administrador podem ver os dados. Quando um cuidador salva um registro, os outros recebem uma notificação com um resumo curto (por exemplo, o tipo de registro e o nome do bebê)."
                     },
                     {
                         icon: "🛡️",
-                        title: "4. Proteção de Dados de Crianças (COPPA & GDPR-K)",
-                        text: "O Koalita BabyCare é destinado e divulgado exclusivamente a pais, responsáveis legais e cuidadores adultos. Não coletamos intencionalmente dados pessoais diretamente de crianças com menos de 13 anos. Todas as informações são inseridas voluntariamente pelos adultos responsáveis pelos cuidados."
+                        title: "4. Proteção dos Dados do Bebê",
+                        text: "O Koalita BabyCare é destinado exclusivamente a pais, mães, responsáveis legais e cuidadores adultos. Não coletamos dados pessoais diretamente de crianças: todos os dados do bebê são inseridos voluntariamente pelo adulto responsável pelos cuidados, que dá o consentimento específico para que os tratemos, como exige o art. 14 da LGPD. Usamos esses dados somente no melhor interesse do bebê, para ajudar a família a cuidar dele, e nunca para publicidade nem para criar perfis comerciais."
                     },
                     {
                         icon: "🔒",
@@ -552,9 +634,51 @@
                         text: "Você tem controle total dos seus registros o tempo todo. Na aba Ajustes do app, qualquer usuário pode editar, exportar ou <strong>excluir de forma definitiva</strong> o perfil do bebê, o histórico de registros ou a conta da família inteira. Ao excluir a sua conta, só ficam os registros de compra que o Google Play mantém conforme as próprias políticas e a impressão do teste grátis descrita na seção 6. Para ver o passo a passo ou pedir a exclusão sem ter o app instalado, acesse a aba 'Exclusão de Conta'."
                     },
                     {
+                        icon: "⚖️",
+                        title: "8. Controlador, Finalidades e Bases Legais",
+                        text: "O controlador dos seus dados é a Onze Solutions, desenvolvedora do Koalita BabyCare, com sede no México. Os dados de contato completos aparecem na página do Koalita BabyCare no Google Play. Tratamos os dados somente para estas finalidades e com estas bases legais (arts. 7º, 11 e 14 da LGPD):",
+                        list: [
+                            "<strong>Prestar o serviço que você pediu</strong> (conta, sincronização da família, lembretes, notificações entre cuidadores e o plano Premium): execução do contrato que você aceita ao usar o app.",
+                            "<strong>Dados de saúde e desenvolvimento do bebê</strong> (mamadas, sono, fraldas, temperatura, sintomas, remédios, vacinas e medidas): o seu consentimento específico e em destaque como pai, mãe ou responsável legal, dado ao cadastrar o bebê e aceitar esta Política. Você pode revogá-lo a qualquer momento excluindo esses dados ou a sua conta.",
+                            "<strong>Relatórios técnicos de falhas e prevenção do uso repetido do teste grátis:</strong> nosso legítimo interesse em manter o app estável e evitar abusos, sem incluir os registros do bebê.",
+                            "<strong>Registros de compra:</strong> cumprimento de obrigações legais e fiscais, por meio do Google Play."
+                        ]
+                    },
+                    {
+                        icon: "🌎",
+                        title: "9. Transferência Internacional de Dados",
+                        text: "Nossos prestadores (Google Firebase, Google Play e RevenueCat) tratam os dados em servidores localizados principalmente nos Estados Unidos e, quando for o caso, em outros países onde atuam. Por isso, se você usa o app no Brasil ou em outro país, seus dados são transferidos para fora dele. Escolhemos prestadores que aplicam criptografia, controles de acesso e garantias contratuais de proteção de dados, e compartilhamos com eles apenas o necessário para prestar o serviço descrito na seção 6."
+                    },
+                    {
+                        icon: "⏳",
+                        title: "10. Por Quanto Tempo Guardamos os Dados",
+                        text: "Guardamos os seus dados enquanto a sua conta ou a sua família estiverem ativas. Se você excluir um registro, o perfil de um bebê ou a sua conta, nós os apagamos da nuvem e do aparelho, exceto os registros de compra que o Google Play mantém conforme as próprias políticas e a impressão do teste grátis descrita na seção 6. Os relatórios técnicos de falhas são apagados automaticamente nos prazos do Firebase Crashlytics."
+                    },
+                    {
+                        icon: "🧾",
+                        title: "11. Seus Direitos como Titular",
+                        text: "Conforme o art. 18 da LGPD (e as leis de proteção de dados do seu país), você pode nos pedir a qualquer momento:",
+                        list: [
+                            "Confirmação de que tratamos os seus dados e acesso a eles.",
+                            "Correção de dados incompletos, inexatos ou desatualizados.",
+                            "Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desacordo com a LGPD.",
+                            "Portabilidade dos seus dados para outro serviço. Na aba Ajustes você já pode exportá-los em CSV e PDF.",
+                            "Eliminação dos dados tratados com o seu consentimento.",
+                            "Informação sobre com quais prestadores compartilhamos os seus dados (seção 6).",
+                            "Informação sobre a possibilidade de não dar o consentimento e as consequências: sem os dados do bebê, o app não consegue manter o registro dele.",
+                            "Revogação do consentimento.",
+                            "Petição contra nós perante a Autoridade Nacional de Proteção de Dados (ANPD)."
+                        ]
+                    },
+                    {
+                        icon: "🔄",
+                        title: "12. Mudanças nesta Política",
+                        text: "Se mudarmos esta Política, atualizaremos a data acima e, se a mudança for importante, avisaremos você dentro do app antes de ela entrar em vigor."
+                    },
+                    {
                         icon: "✉️",
-                        title: "8. Contato e Dúvidas",
-                        text: "Para qualquer pergunta, esclarecimento ou pedido sobre os seus direitos de privacidade ou o tratamento dos seus dados (inclusive os previstos na LGPD), fale com a nossa equipe em: <strong>support.koalitababycare@gmail.com</strong>"
+                        title: "13. Contato e Encarregado (DPO)",
+                        text: "Para exercer os seus direitos ou tirar qualquer dúvida sobre o tratamento dos seus dados, escreva para o nosso canal de privacidade, que também cumpre a função de encarregado pelo tratamento de dados pessoais: <strong>support.koalitababycare@gmail.com</strong>. Respondemos em até 15 dias."
                     }
                 ]
             }
