@@ -411,11 +411,13 @@
                         title: "1. Información que Recopilamos",
                         text: "Koalita BabyCare permite a los cuidadores registrar información esencial para el seguimiento pediátrico y nutricional del bebé:",
                         list: [
-                            "<strong>Perfil del Bebé:</strong> Nombre, fecha de nacimiento, sexo biológico y medidas antropométricas (peso, talla y perímetro cefálico). <em>NO solicitamos, no capturamos ni guardamos fotos de bebés en ningún momento.</em>",
+                            "<strong>Perfil del Bebé:</strong> Nombre, fecha de nacimiento, sexo biológico y medidas antropométricas (peso, talla y perímetro cefálico). <em>No subimos fotos de tu bebé a la nube. Si eliges una foto para la tarjeta de cumple-mes, se guarda solo en tu teléfono, en una carpeta privada que no entra en las copias de seguridad, y se borra al quitarla, al borrar al bebé o al eliminar tu cuenta.</em>",
                             "<strong>Registros de Cuidado Diario:</strong> Tomas de leche materna o fórmula (incluida la duración de cada lado), extracción de leche, cambios de pañal (incluidos el color y la consistencia de las deposiciones), siestas, tiempo boca abajo, temperatura corporal, síntomas, vacunas aplicadas y medicamentos administrados.",
                             "<strong>Salud y desarrollo:</strong> vacunas, síntomas, alergias, condiciones crónicas, grupo sanguíneo, datos del pediatra, hitos del desarrollo, dientes y alimentos introducidos con sus reacciones.",
                             "<strong>Cuidadores:</strong> Rol familiar (Mamá, Papá, Abuelo/a, Niñera) y correo electrónico en caso de optar por la sincronización familiar en la nube.",
-                            "<strong>Prueba de tu consentimiento:</strong> la versión del aviso aceptado, la fecha y la hora, el idioma y la versión de la app (ver sección 8)."
+                            "<strong>Guardia nocturna (opcional):</strong> si tu familia la activa, se guarda el horario de la noche, qué cuidador está de turno en cada tramo, quién la configuró y la zona horaria. Solo la ven los miembros de la familia y sirve para decidir en qué teléfonos suenan los avisos.",
+                            "<strong>Prueba de tu consentimiento:</strong> la versión del aviso aceptado, la fecha y la hora, el idioma y la versión de la app (ver sección 8).",
+                            "<strong>Conteos anónimos de uso:</strong> contamos cuántas veces se usan algunas funciones (por ejemplo, la revisión del llanto, el aviso de dosis, las tarjetas de cumple-mes o la guardia nocturna), sumados por mes y plataforma, para mejorar la app. Solo se envían si aceptaste el aviso de privacidad y no incluyen tu nombre, el de tu bebé ni ningún registro."
                         ]
                     },
                     {
@@ -426,7 +428,7 @@
                     {
                         icon: "☁️",
                         title: "3. Sincronización Familiar en la Nube (Opcional)",
-                        text: "Si los padres deciden habilitar la sincronización entre cuidadores, la información se transmite y almacena en Google Cloud / Firebase Firestore mediante canales cifrados TLS en tránsito y cifrado estándar AES-256 en reposo. El acceso está estrictamente protegido y solo miembros con el Código de Familia único o código QR generado por el administrador pueden visualizar los datos. Cuando un cuidador guarda un registro, los demás reciben una notificación con un resumen breve (por ejemplo, el tipo de registro y el nombre del bebé)."
+                        text: "Si los padres deciden habilitar la sincronización entre cuidadores, la información se transmite y almacena en Google Cloud / Firebase Firestore mediante canales cifrados TLS en tránsito y cifrado estándar AES-256 en reposo. El acceso está estrictamente protegido y solo miembros con el Código de Familia único o código QR generado por el administrador pueden visualizar los datos. Cuando un cuidador guarda un registro, los demás reciben una notificación con un resumen breve (por ejemplo, el tipo de registro y el nombre del bebé). Durante la guardia nocturna, quien no está de turno recibe esos datos sin sonido para que el teléfono se mantenga al día."
                     },
                     {
                         icon: "🛡️",
@@ -444,7 +446,9 @@
                                 "<strong>Micrófono (Solo Asistente de Voz):</strong> Se activa únicamente cuando tocas el micrófono para hablar con Koalita. El reconocimiento de voz lo realiza el servicio de voz del propio iPhone (Apple), que devuelve a la app solo el texto reconocido. Koalita BabyCare no graba ni guarda el audio; el texto se usa únicamente para crear el registro o responder tu pregunta."
                             ),
                             "<strong>Alarmas y Notificaciones:</strong> Necesarias para recordatorios puntuales de medicamentos, vacunas y consultas médicas.",
-                            "<strong>Compartir Documentos:</strong> Utilizado mediante FileProvider únicamente cuando el usuario solicita expresamente exportar o compartir el informe clínico pediátrico en formato PDF."
+                            "<strong>Compartir Documentos:</strong> Utilizado mediante FileProvider únicamente cuando el usuario solicita expresamente exportar o compartir el informe clínico pediátrico en formato PDF.",
+                            "<strong>Fotos (solo tarjeta de cumple-mes):</strong> el selector del sistema te deja elegir una sola foto; la app no ve el resto de tu galería. Al tocar «Guardar en fotos», la tarjeta se guarda en tu galería; el teléfono puede pedirte permiso solo para eso.",
+                            "<strong>Imágenes que compartes:</strong> las tarjetas de cumple-mes y de «Pasar el turno» se crean en tu teléfono y solo se envían a la app o persona que elijas. En «Pasar el turno», los nombres de «De» y «Para» y la nota no se guardan."
                         ]
                     },
                     {
@@ -548,11 +552,13 @@
                         title: "1. Information We Collect",
                         text: "Koalita BabyCare enables caregivers to record essential data for pediatric health and daily development:",
                         list: [
-                            "<strong>Baby Profile:</strong> Name, date of birth, biological sex, and anthropometric metrics (weight, height, and head circumference). <em>We do NOT request, collect, or store photos of babies.</em>",
+                            "<strong>Baby Profile:</strong> Name, date of birth, biological sex, and anthropometric metrics (weight, height, and head circumference). <em>We never upload photos of your baby to the cloud. If you choose a photo for a monthly card, it is kept only on your phone, in a private folder excluded from backups, and deleted when you remove it, delete the baby or delete your account.</em>",
                             "<strong>Daily Care Logs:</strong> Breastfeeding (including time on each side) and bottle feedings, milk pumping, diaper changes (including stool color and consistency), sleep hours, tummy time, body temperature, symptoms, vaccines, and administered medications.",
                             "<strong>Health & development:</strong> vaccines, symptoms, allergies, chronic conditions, blood type, pediatrician details, developmental milestones, teeth, and foods introduced with any reactions.",
                             "<strong>Caregivers:</strong> Family role (Mom, Dad, Grandparent, Nanny) and authentication email if cloud synchronization is enabled.",
-                            "<strong>Proof of your consent:</strong> the version of the notice you accepted, the date and time, the language, and the app version (see section 8)."
+                            "<strong>Night watch (optional):</strong> if your family turns it on, we store the night window, which caregiver is on duty in each part of it, who set it up and the time zone. Only family members can see it, and it is used to decide which phones ring for alerts.",
+                            "<strong>Proof of your consent:</strong> the version of the notice you accepted, the date and time, the language, and the app version (see section 8).",
+                            "<strong>Anonymous usage counts:</strong> we count how often certain features are used (for example, the crying check, the dose warning, monthly cards or the night watch), added up by month and platform, to improve the app. They are only sent if you accepted the privacy notice and do not include your name, your baby’s name or any records."
                         ]
                     },
                     {
@@ -563,7 +569,7 @@
                     {
                         icon: "☁️",
                         title: "3. Encrypted Family Cloud Sync (Optional)",
-                        text: "If caregivers choose to enable family synchronization, records are transferred and hosted on Google Cloud / Firebase Firestore using TLS encryption in transit and AES-256 encryption at rest. Access is strictly compartmentalized; only authorized members with your unique Family Code or QR code can view the records. When a caregiver saves a log, the others receive a notification with a short summary (for example, the type of log and the baby's name)."
+                        text: "If caregivers choose to enable family synchronization, records are transferred and hosted on Google Cloud / Firebase Firestore using TLS encryption in transit and AES-256 encryption at rest. Access is strictly compartmentalized; only authorized members with your unique Family Code or QR code can view the records. When a caregiver saves a log, the others receive a notification with a short summary (for example, the type of log and the baby's name). During a night watch, caregivers who are off duty receive this data silently so their phone stays up to date."
                     },
                     {
                         icon: "🛡️",
@@ -581,7 +587,9 @@
                                 "<strong>Microphone (Voice Assistant Only):</strong> Turned on only when you tap the microphone to talk to Koalita. Speech recognition is performed by your iPhone's own speech service (Apple), which returns only the recognized text to the app. Koalita BabyCare does not record or store audio; the text is used only to create the log or answer your question."
                             ),
                             "<strong>Alarms & Notifications:</strong> Required for timely reminders for medications, vaccines, and doctor visits.",
-                            "<strong>Document Sharing:</strong> Utilized via FileProvider only when the user explicitly requests exporting or sharing the pediatric summary report in PDF format."
+                            "<strong>Document Sharing:</strong> Utilized via FileProvider only when the user explicitly requests exporting or sharing the pediatric summary report in PDF format.",
+                            "<strong>Photos (monthly cards only):</strong> the system picker lets you choose a single photo; the app cannot see the rest of your gallery. When you tap “Save to photos”, the card is saved to your gallery; your phone may ask for permission only for that.",
+                            "<strong>Images you share:</strong> monthly cards and “Hand over” cards are created on your phone and only sent to the app or person you choose. In “Hand over”, the “From” and “To” names and the note are not saved."
                         ]
                     },
                     {
@@ -685,11 +693,13 @@
                         title: "1. Informações que Coletamos",
                         text: "O Koalita BabyCare permite que os cuidadores registrem as informações essenciais para o acompanhamento da saúde e da alimentação do bebê:",
                         list: [
-                            "<strong>Perfil do Bebê:</strong> nome, data de nascimento, sexo biológico e medidas (peso, altura e perímetro cefálico). <em>NÃO pedimos, não coletamos e não guardamos fotos de bebês em nenhum momento.</em>",
+                            "<strong>Perfil do Bebê:</strong> nome, data de nascimento, sexo biológico e medidas (peso, altura e perímetro cefálico). <em>Não enviamos fotos do seu bebê para a nuvem. Se você escolher uma foto para o cartão de mesversário, ela fica só no seu celular, numa pasta privada que não entra nos backups, e é apagada quando você a remove, apaga o bebê ou exclui sua conta.</em>",
                             "<strong>Registros dos Cuidados Diários:</strong> mamadas no peito ou na mamadeira (incluindo a duração em cada peito), extração de leite, trocas de fralda (incluindo a cor e a consistência das fezes), sonecas, tempo de bruços, temperatura, sintomas, vacinas aplicadas e remédios dados.",
                             "<strong>Saúde e desenvolvimento:</strong> vacinas, sintomas, alergias, condições crônicas, tipo sanguíneo, dados do pediatra, marcos do desenvolvimento, dentes e alimentos introduzidos com suas reações.",
                             "<strong>Cuidadores:</strong> papel na família (Mamãe, Papai, Avô/Avó, Babá) e e-mail, se você ativar a sincronização da família na nuvem.",
-                            "<strong>Prova do seu consentimento:</strong> a versão do aviso aceito, a data e a hora, o idioma e a versão do app (veja a seção 8)."
+                            "<strong>Plantão noturno (opcional):</strong> se a sua família o ativar, guardamos o período da noite, qual cuidador está de plantão em cada parte, quem o configurou e o fuso horário. Só os integrantes da família podem ver, e isso serve para decidir em quais celulares os avisos tocam.",
+                            "<strong>Prova do seu consentimento:</strong> a versão do aviso aceito, a data e a hora, o idioma e a versão do app (veja a seção 8).",
+                            "<strong>Contagens anônimas de uso:</strong> contamos quantas vezes algumas funções são usadas (por exemplo, a verificação do choro, o aviso de dose, os cartões de mesversário ou o plantão noturno), somadas por mês e plataforma, para melhorar o app. Só são enviadas se você aceitou o aviso de privacidade e não incluem seu nome, o do seu bebê nem nenhum registro."
                         ]
                     },
                     {
@@ -700,7 +710,7 @@
                     {
                         icon: "☁️",
                         title: "3. Sincronização da Família na Nuvem (Opcional)",
-                        text: "Se os pais decidirem ativar a sincronização entre cuidadores, as informações são enviadas e guardadas no Google Cloud / Firebase Firestore, com criptografia TLS durante o envio e AES-256 no armazenamento. O acesso é protegido: só os integrantes com o Código da Família ou o QR Code gerado pelo administrador podem ver os dados. Quando um cuidador salva um registro, os outros recebem uma notificação com um resumo curto (por exemplo, o tipo de registro e o nome do bebê)."
+                        text: "Se os pais decidirem ativar a sincronização entre cuidadores, as informações são enviadas e guardadas no Google Cloud / Firebase Firestore, com criptografia TLS durante o envio e AES-256 no armazenamento. O acesso é protegido: só os integrantes com o Código da Família ou o QR Code gerado pelo administrador podem ver os dados. Quando um cuidador salva um registro, os outros recebem uma notificação com um resumo curto (por exemplo, o tipo de registro e o nome do bebê). Durante o plantão noturno, quem não está de plantão recebe esses dados sem som, para que o celular continue atualizado."
                     },
                     {
                         icon: "🛡️",
@@ -718,7 +728,9 @@
                                 "<strong>Microfone (Somente Assistente de Voz):</strong> é ativado apenas quando você toca no microfone para falar com a Koalita. O reconhecimento de fala é feito pelo serviço de voz do próprio iPhone (Apple), que devolve ao app só o texto reconhecido. O Koalita BabyCare não grava nem guarda o áudio; o texto é usado apenas para criar o registro ou responder à sua pergunta."
                             ),
                             "<strong>Alarmes e Notificações:</strong> necessários para os lembretes de remédios, vacinas e consultas na hora certa.",
-                            "<strong>Compartilhamento de Documentos:</strong> usado por meio do FileProvider apenas quando você pede para exportar ou compartilhar o relatório pediátrico em PDF."
+                            "<strong>Compartilhamento de Documentos:</strong> usado por meio do FileProvider apenas quando você pede para exportar ou compartilhar o relatório pediátrico em PDF.",
+                            "<strong>Fotos (só cartões de mesversário):</strong> o seletor do sistema deixa você escolher uma única foto; o app não vê o resto da sua galeria. Ao tocar em «Salvar nas fotos», o cartão é salvo na sua galeria; o celular pode pedir permissão só para isso.",
+                            "<strong>Imagens que você compartilha:</strong> os cartões de mesversário e de «Passar o turno» são criados no seu celular e só vão para o app ou a pessoa que você escolher. Em «Passar o turno», os nomes de «De» e «Para» e a nota não são salvos."
                         ]
                     },
                     {
