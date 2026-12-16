@@ -3,363 +3,659 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff8ef">
     <title>Koalita BabyCare | Portal Legal & Privacidad</title>
     <meta name="description" content="Portal legal oficial de Koalita BabyCare by Onze Solutions. Política de Privacidad, Términos y Condiciones de Uso y Solicitud de Eliminación de Cuenta y Datos.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/app-icon.webp" type="image/webp">
     <style>
-        :root {
-            --primary: #059669;
-            --primary-light: #ecfdf5;
-            --primary-dark: #047857;
-            --accent: #10b981;
-            --bg: #f8fafc;
-            --surface: #ffffff;
-            --border: #e2e8f0;
-            --text-main: #0f172a;
-            --text-muted: #475569;
-            --radius-lg: 24px;
-            --radius-md: 16px;
-            --shadow: 0 10px 30px -5px rgba(5, 150, 105, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.04);
-            --warning-bg: #fffbebf5;
-            --warning-border: #fde68a;
-            --warning-text: #92400e;
+        @font-face {
+            font-family: Nunito;
+            src: url("assets/nunito.woff2") format("woff2");
+            font-weight: 200 1000;
+            font-display: swap;
         }
 
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg: #12100e;
-                --surface: #1e1c19;
-                --border: #2e2a25;
-                --text-main: #f8fafc;
-                --text-muted: #cbd5e1;
-                --primary-light: #064e3b;
-                --warning-bg: #2d2417;
-                --warning-border: #54401e;
-                --warning-text: #fef3c7;
-            }
+        :root {
+            color-scheme: light;
+            --cream: #fff8ef;
+            --paper: #fffdf9;
+            --ink: #2f2238;
+            --muted: #64566b;
+            --plum: #694986;
+            --plum-deep: #3b2650;
+            --gold: #c98a3d;
+            --mint: #dff0e5;
+            --lav: #efe5f7;
+            --night: #241a33;
+            --night-2: #33264a;
+
+            --bg: var(--cream);
+            --surface: #ffffff;
+            --border: #efe2d4;
+            --border-strong: #e3d1be;
+            --text: var(--ink);
+            --text-muted: var(--muted);
+            --accent: var(--plum);
+            --accent-deep: var(--plum-deep);
+            --pill-active-bg: var(--plum-deep);
+            --pill-active-text: #ffffff;
+            --pill-hover-bg: var(--lav);
+            --icon-badge-bg: var(--lav);
+            --chip-bg: #ffffff;
+            --chip-border: #ecdcc9;
+            --chip-text: var(--plum-deep);
+            --chip-dot: var(--gold);
+
+            --info-bg: var(--mint);
+            --info-border: #b8dfc6;
+            --info-accent: #2f6b4c;
+            --info-text: var(--ink);
+
+            --warning-bg: #fff4df;
+            --warning-border: #ebd1a4;
+            --warning-accent: var(--gold);
+            --warning-text: #4a3110;
+
+            --top-bg-fallback: rgba(255, 248, 239, 0.9);
+            --top-bg: color-mix(in srgb, var(--cream) 88%, transparent);
+            --shadow-sm: 0 2px 10px rgba(59, 38, 80, 0.05);
+            --shadow-md: 0 12px 28px -10px rgba(59, 38, 80, 0.09), 0 2px 6px rgba(59, 38, 80, 0.04);
+            --focus-ring: var(--plum);
+
+            --radius-xl: 24px;
+            --radius-lg: 20px;
+            --radius-pill: 999px;
         }
 
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        html {
+            font-family: Nunito, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            -webkit-text-size-adjust: 100%;
         }
 
         body {
             background-color: var(--bg);
-            color: var(--text-main);
+            color: var(--text);
             line-height: 1.65;
-            padding: 30px 18px;
-            display: flex;
-            justify-content: center;
+            min-height: 100vh;
+            overflow-x: clip;
         }
 
-        .container {
-            max-width: 900px;
-            width: 100%;
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
         }
 
-        /* Top Nav Bar / Tabs */
-        .nav-wrapper {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 30px;
-            padding-bottom: 16px;
+        button {
+            font-family: inherit;
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--focus-ring);
+            outline-offset: 3px;
+        }
+
+        /* Sticky Header */
+        .top {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: var(--top-bg-fallback);
+            background: var(--top-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border);
         }
 
-        .tabs-nav {
+        .top-inner {
+            max-width: 920px;
+            width: 100%;
+            margin-inline: auto;
+            padding: 10px 18px;
+            min-height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .brand-logo {
+            width: 7rem;
+            height: auto;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-pill);
+            padding: 3px;
+            box-shadow: var(--shadow-sm);
+            flex-shrink: 0;
+        }
+
+        .lang-btn {
+            min-width: 44px;
+            min-height: 44px;
+            padding: 0 12px;
+            background: transparent;
+            border: none;
+            border-radius: var(--radius-pill);
+            font-size: 0.88rem;
+            font-weight: 800;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .lang-btn:hover {
+            color: var(--text);
+            background: var(--pill-hover-bg);
+        }
+
+        .lang-btn.active {
+            background: var(--pill-active-bg);
+            color: var(--pill-active-text);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 920px;
+            width: 100%;
+            margin-inline: auto;
+            padding: 24px 18px 40px;
+        }
+
+        /* Document Tabs & Store Controls */
+        .nav-wrapper {
             display: flex;
             flex-wrap: wrap;
-            gap: 8px;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+
+        .tabs-nav {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
             background: var(--surface);
             padding: 5px;
-            border-radius: var(--radius-md);
+            border-radius: var(--radius-pill);
             border: 1px solid var(--border);
-            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            box-shadow: var(--shadow-sm);
         }
 
         .tab-btn {
+            min-height: 44px;
+            padding: 8px 18px;
             background: transparent;
             border: none;
-            padding: 8px 18px;
-            border-radius: 12px;
-            font-size: 0.92rem;
-            font-weight: 700;
+            border-radius: var(--radius-pill);
+            font-size: 0.93rem;
+            font-weight: 800;
             color: var(--text-muted);
             cursor: pointer;
-            transition: all 0.2s ease;
+            transition: background-color 0.2s ease, color 0.2s ease;
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 6px;
             text-decoration: none;
         }
 
         .tab-btn:hover {
-            color: var(--text-main);
-            background: rgba(16, 185, 129, 0.08);
+            color: var(--text);
+            background: var(--pill-hover-bg);
         }
 
         .tab-btn.active {
-            background: var(--primary);
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.28);
-        }
-
-        .lang-switch {
-            display: inline-flex;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 4px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
-        }
-
-        .lang-btn {
-            background: transparent;
-            border: none;
-            padding: 6px 14px;
-            font-size: 0.88rem;
-            font-weight: 600;
-            color: var(--text-muted);
-            cursor: pointer;
-            border-radius: 8px;
-            transition: all 0.2s ease;
-        }
-
-        .lang-btn.active {
-            background: var(--primary);
-            color: #ffffff;
-            box-shadow: 0 2px 8px rgba(5, 150, 105, 0.3);
+            background: var(--pill-active-bg);
+            color: var(--pill-active-text);
         }
 
         .nav-controls {
             display: flex;
             flex-wrap: wrap;
             align-items: center;
-            gap: 8px;
+            justify-content: center;
+            gap: 10px;
         }
 
         .store-switch {
             display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 4px;
             background: var(--surface);
             border: 1px solid var(--border);
-            border-radius: 12px;
+            border-radius: var(--radius-pill);
             padding: 4px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            box-shadow: var(--shadow-sm);
         }
 
         .store-btn {
+            min-height: 44px;
+            padding: 8px 14px;
             background: transparent;
             border: none;
-            padding: 6px 10px;
-            font-size: 0.82rem;
-            font-weight: 600;
+            border-radius: var(--radius-pill);
+            font-size: 0.86rem;
+            font-weight: 800;
             color: var(--text-muted);
             cursor: pointer;
-            border-radius: 8px;
-            transition: all 0.2s ease;
+            transition: background-color 0.2s ease, color 0.2s ease;
             white-space: nowrap;
         }
 
         .store-btn:hover {
-            color: var(--text-main);
-            background: rgba(16, 185, 129, 0.08);
+            color: var(--text);
+            background: var(--pill-hover-bg);
         }
 
         .store-btn.active {
-            background: var(--primary);
-            color: #ffffff;
-            box-shadow: 0 2px 8px rgba(5, 150, 105, 0.3);
+            background: var(--pill-active-bg);
+            color: var(--pill-active-text);
         }
 
+        /* Hero Page Header */
         .header {
             text-align: center;
-            margin-bottom: 30px;
+            margin-bottom: 28px;
         }
 
-        .logo-badge {
+        .hero-mascot {
+            width: 96px;
+            height: 96px;
+            margin: 0 auto 14px;
+            display: grid;
+            place-items: center;
+        }
+
+        .hero-mascot img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            filter: drop-shadow(0 8px 18px rgba(59, 38, 80, 0.12));
+        }
+
+        .chip {
             display: inline-flex;
             align-items: center;
-            justify-content: center;
-            width: 68px;
-            height: 68px;
-            background: linear-gradient(135deg, #10b981, #047857);
-            border-radius: 20px;
-            box-shadow: 0 8px 24px rgba(5, 150, 105, 0.28);
-            font-size: 34px;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: var(--radius-pill);
+            background: var(--chip-bg);
+            border: 1px solid var(--chip-border);
+            color: var(--chip-text);
+            font-weight: 800;
+            font-size: 0.86rem;
             margin-bottom: 14px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .chip::before {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--chip-dot);
+            flex-shrink: 0;
         }
 
         h1 {
-            font-size: 2.2rem;
-            font-weight: 800;
-            letter-spacing: -0.03em;
-            margin-bottom: 6px;
-            color: var(--text-main);
+            font-size: clamp(2rem, 5vw, 2.95rem);
+            font-weight: 900;
+            line-height: 1.08;
+            letter-spacing: -0.04em;
+            margin-bottom: 10px;
+            color: var(--text);
+            text-wrap: balance;
         }
 
         .updated-date {
-            font-size: 0.95rem;
+            font-size: 0.96rem;
             color: var(--text-muted);
-            font-weight: 500;
+            font-weight: 600;
         }
 
+        /* Notice Banners */
         .notice-banner {
             background-color: var(--warning-bg);
-            border: 1.5px solid var(--warning-border);
-            border-radius: var(--radius-md);
+            border: 1px solid var(--warning-border);
+            border-left: 5px solid var(--warning-accent);
+            border-radius: var(--radius-lg);
             padding: 20px 24px;
-            margin-bottom: 28px;
+            margin-bottom: 24px;
             color: var(--warning-text);
-            box-shadow: var(--shadow);
-            border-left: 6px solid #f59e0b;
+            box-shadow: var(--shadow-sm);
+            overflow-wrap: break-word;
         }
 
         .notice-banner.info {
-            background-color: var(--surface);
-            border: 1.5px solid #10b981;
-            border-left: 6px solid #059669;
-            color: var(--text-main);
+            background-color: var(--info-bg);
+            border: 1px solid var(--info-border);
+            border-left: 5px solid var(--info-accent);
+            color: var(--info-text);
         }
 
         .notice-banner p {
             font-size: 0.98rem;
-            line-height: 1.6;
+            line-height: 1.65;
         }
 
+        .notice-banner strong {
+            font-weight: 800;
+        }
+
+        /* Highlights Grid */
         .highlights-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-            gap: 12px;
-            margin-bottom: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 14px;
+            margin-bottom: 26px;
         }
 
         .highlight-card {
             background: var(--surface);
             border: 1px solid var(--border);
-            border-radius: var(--radius-md);
-            padding: 14px 16px;
-            box-shadow: var(--shadow);
+            border-radius: var(--radius-lg);
+            padding: 18px;
+            box-shadow: var(--shadow-sm);
+            overflow-wrap: break-word;
         }
 
         .highlight-card h3 {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--primary);
-            margin-bottom: 4px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .highlight-card p {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-
-        .section-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-lg);
-            padding: 26px 30px;
-            margin-bottom: 20px;
-            box-shadow: var(--shadow);
-        }
-
-        .section-card h2 {
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: var(--text-main);
-            margin-bottom: 12px;
+            font-size: 0.97rem;
+            font-weight: 800;
+            color: var(--accent-deep);
+            margin-bottom: 8px;
             display: flex;
             align-items: center;
             gap: 10px;
+            line-height: 1.3;
         }
 
-        .section-card p, .section-card ul {
+        .highlight-card p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+        }
+
+        /* Discreet Lavender Icon Circles */
+        .icon-pill {
+            width: 30px;
+            height: 30px;
+            min-width: 30px;
+            border-radius: 50%;
+            background: var(--icon-badge-bg);
+            display: inline-grid;
+            place-items: center;
+            font-size: 0.9rem;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        .icon-pill-md {
+            width: 36px;
+            height: 36px;
+            min-width: 36px;
+            font-size: 1rem;
+        }
+
+        /* Section Cards */
+        .section-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            padding: clamp(20px, 4vw, 30px);
+            margin-bottom: 18px;
+            box-shadow: var(--shadow-md);
+            overflow-wrap: break-word;
+        }
+
+        .section-card h2 {
+            font-size: clamp(1.12rem, 2.2vw, 1.32rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: var(--text);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            line-height: 1.3;
+        }
+
+        .section-card p,
+        .section-card ul {
             font-size: 0.98rem;
             color: var(--text-muted);
-            line-height: 1.7;
+            line-height: 1.72;
+        }
+
+        .section-card strong {
+            color: var(--text);
+            font-weight: 800;
         }
 
         .section-card ul {
-            margin-top: 10px;
+            margin-top: 12px;
             padding-left: 22px;
         }
 
         .section-card li {
-            margin-bottom: 8px;
+            margin-bottom: 9px;
         }
 
+        .section-card li:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-card li::marker {
+            color: var(--accent);
+        }
+
+        .section-card code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.9em;
+            background: var(--icon-badge-bg);
+            color: var(--text);
+            padding: 2px 7px;
+            border-radius: 8px;
+            overflow-wrap: anywhere;
+        }
+
+        /* Footer */
         .footer {
-            text-align: center;
             margin-top: 40px;
-            padding-top: 24px;
+            padding-top: 28px;
             border-top: 1px solid var(--border);
-            font-size: 0.9rem;
+            font-size: 0.92rem;
             color: var(--text-muted);
         }
 
+        .footer-inner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .footer-brand .brand-logo {
+            width: 6.5rem;
+        }
+
         .contact-box {
-            display: inline-block;
-            margin-top: 10px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
             padding: 10px 20px;
             background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            font-weight: 600;
-            color: var(--primary);
+            border: 1.5px solid var(--border-strong);
+            border-radius: var(--radius-pill);
+            font-weight: 800;
+            color: var(--accent-deep);
             text-decoration: none;
-            transition: all 0.2s;
+            transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+            word-break: break-word;
         }
 
         .contact-box:hover {
-            border-color: var(--primary);
-            background: var(--primary-light);
+            border-color: var(--pill-active-bg);
+            background: var(--pill-active-bg);
+            color: var(--pill-active-text);
+        }
+
+        /* Responsive */
+        @media (max-width: 720px) {
+            .tabs-nav {
+                width: 100%;
+                border-radius: 22px;
+                padding: 6px;
+            }
+
+            .nav-controls {
+                width: 100%;
+            }
+
+            .store-switch {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-brand {
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .top-inner {
+                padding: 10px 14px;
+            }
+
+            .brand-logo {
+                width: 6rem;
+            }
+
+            .container {
+                padding: 20px 16px 36px;
+            }
+
+            .tabs-nav {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 6px;
+            }
+
+            .tab-btn {
+                width: 100%;
+            }
+
+            .store-switch {
+                border-radius: 22px;
+                padding: 5px;
+            }
+
+            .store-btn {
+                flex: 1 1 140px;
+                white-space: normal;
+                text-align: center;
+                padding: 8px 10px;
+                font-size: 0.84rem;
+                line-height: 1.25;
+            }
+
+            .notice-banner {
+                padding: 16px 18px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                transition: none !important;
+            }
         }
     </style>
 </head>
 <body>
 
+<header class="top">
+    <div class="top-inner">
+        <div class="brand">
+            <img class="brand-logo" src="assets/koalita-babycare-logo.webp" alt="Koalita BabyCare" width="640" height="320">
+        </div>
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Idioma">
+            <button class="lang-btn active" id="btnEs" type="button" aria-pressed="true" onclick="setLang('es')">ES</button>
+            <button class="lang-btn" id="btnEn" type="button" aria-pressed="false" onclick="setLang('en')">EN</button>
+            <button class="lang-btn" id="btnPt" type="button" aria-pressed="false" onclick="setLang('pt')">PT</button>
+        </div>
+    </div>
+</header>
+
 <div class="container">
 
-    <!-- Top Navigation: Tabs, Store and Language -->
-    <nav class="nav-wrapper">
-        <div class="tabs-nav" id="mainTabs">
-            <button class="tab-btn active" id="tabPrivacy" onclick="switchTab('privacy')">
-                <span>🛡️</span> <span id="labelTabPrivacy">Política de Privacidad</span>
+    <!-- Navigation: Document Tabs & Store Selector -->
+    <div class="nav-wrapper">
+        <nav class="tabs-nav" id="mainTabs" aria-label="Documentos legales">
+            <button class="tab-btn active" id="tabPrivacy" type="button" aria-current="page" onclick="switchTab('privacy')">
+                <span id="labelTabPrivacy">Política de Privacidad</span>
             </button>
-            <button class="tab-btn" id="tabTerms" onclick="switchTab('terms')">
-                <span>📜</span> <span id="labelTabTerms">Términos y Condiciones</span>
+            <button class="tab-btn" id="tabTerms" type="button" onclick="switchTab('terms')">
+                <span id="labelTabTerms">Términos y Condiciones</span>
             </button>
-            <button class="tab-btn" id="tabDeletion" onclick="switchTab('deletion')">
-                <span>🗑️</span> <span id="labelTabDeletion">Eliminación de Cuenta</span>
+            <button class="tab-btn" id="tabDeletion" type="button" onclick="switchTab('deletion')">
+                <span id="labelTabDeletion">Eliminación de Cuenta</span>
             </button>
-        </div>
+        </nav>
 
         <div class="nav-controls">
             <div class="store-switch" id="storeSwitch" role="group" aria-label="Tienda">
-                <button class="store-btn" id="btnIos" type="button" onclick="setStore('ios')">iPhone (App Store)</button>
-                <button class="store-btn" id="btnAndroid" type="button" onclick="setStore('android')">Android (Google Play)</button>
-            </div>
-
-            <div class="lang-switch">
-                <button class="lang-btn active" id="btnEs" onclick="setLang('es')">ES</button>
-                <button class="lang-btn" id="btnEn" onclick="setLang('en')">EN</button>
-                <button class="lang-btn" id="btnPt" onclick="setLang('pt')">PT</button>
+                <button class="store-btn" id="btnIos" type="button" aria-pressed="false" onclick="setStore('ios')">iPhone (App Store)</button>
+                <button class="store-btn active" id="btnAndroid" type="button" aria-pressed="true" onclick="setStore('android')">Android (Google Play)</button>
             </div>
         </div>
-    </nav>
+    </div>
 
     <header class="header">
-        <div class="logo-badge" id="headerIcon">🛡️</div>
+        <div class="hero-mascot" id="headerIcon">
+            <img src="assets/koala-happy.webp" alt="" width="330" height="330">
+        </div>
+        <span class="chip" id="portalChip">Portal legal · Koalita BabyCare</span>
         <h1 id="mainTitle">Política de Privacidad</h1>
         <p class="updated-date" id="updatedText">Koalita BabyCare by Onze Solutions &bull; Última actualización: 15 de diciembre de 2026</p>
     </header>
@@ -377,8 +673,13 @@
     </main>
 
     <footer class="footer">
-        <p id="footerText">&copy; 2026 Onze Solutions &bull; Koalita BabyCare. Todos los derechos reservados.</p>
-        <a href="mailto:onzetechsolutions@gmail.com" class="contact-box" id="contactBtn">✉️ onzetechsolutions@gmail.com</a>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img class="brand-logo" src="assets/koalita-babycare-logo.webp" alt="Koalita BabyCare" width="640" height="320" loading="lazy">
+                <p id="footerText">&copy; 2026 Onze Solutions &bull; Koalita BabyCare. Todos los derechos reservados.</p>
+            </div>
+            <a href="mailto:onzetechsolutions@gmail.com" class="contact-box" id="contactBtn">onzetechsolutions@gmail.com</a>
+        </div>
     </footer>
 </div>
 
@@ -1423,10 +1724,25 @@
 
     function render() {
         // Actualizar estados de botones de idioma
-        document.getElementById('btnEs').classList.toggle('active', currentLang === 'es');
-        document.getElementById('btnEn').classList.toggle('active', currentLang === 'en');
-        document.getElementById('btnPt').classList.toggle('active', currentLang === 'pt');
+        const btnEs = document.getElementById('btnEs');
+        const btnEn = document.getElementById('btnEn');
+        const btnPt = document.getElementById('btnPt');
+        btnEs.classList.toggle('active', currentLang === 'es');
+        btnEn.classList.toggle('active', currentLang === 'en');
+        btnPt.classList.toggle('active', currentLang === 'pt');
+        btnEs.setAttribute('aria-pressed', String(currentLang === 'es'));
+        btnEn.setAttribute('aria-pressed', String(currentLang === 'en'));
+        btnPt.setAttribute('aria-pressed', String(currentLang === 'pt'));
         document.documentElement.lang = currentLang;
+
+        const uiLabels = {
+            es: { langGroup: 'Idioma', tabsGroup: 'Documentos legales', chip: 'Portal legal · Koalita BabyCare' },
+            en: { langGroup: 'Language', tabsGroup: 'Legal documents', chip: 'Legal Portal · Koalita BabyCare' },
+            pt: { langGroup: 'Idioma', tabsGroup: 'Documentos legais', chip: 'Portal Legal · Koalita BabyCare' }
+        }[currentLang];
+        document.getElementById('langSwitch').setAttribute('aria-label', uiLabels.langGroup);
+        document.getElementById('mainTabs').setAttribute('aria-label', uiLabels.tabsGroup);
+        document.getElementById('portalChip').innerText = uiLabels.chip;
 
         // Actualizar selector de tienda
         const storeLabels = {
@@ -1446,9 +1762,15 @@
         btnAndroid.setAttribute('aria-pressed', String(currentStore === 'android'));
 
         // Actualizar estados de botones de pestañas
-        document.getElementById('tabPrivacy').classList.toggle('active', currentTab === 'privacy');
-        document.getElementById('tabTerms').classList.toggle('active', currentTab === 'terms');
-        document.getElementById('tabDeletion').classList.toggle('active', currentTab === 'deletion');
+        const tabPrivacy = document.getElementById('tabPrivacy');
+        const tabTerms = document.getElementById('tabTerms');
+        const tabDeletion = document.getElementById('tabDeletion');
+        tabPrivacy.classList.toggle('active', currentTab === 'privacy');
+        tabTerms.classList.toggle('active', currentTab === 'terms');
+        tabDeletion.classList.toggle('active', currentTab === 'deletion');
+        if (currentTab === 'privacy') tabPrivacy.setAttribute('aria-current', 'page'); else tabPrivacy.removeAttribute('aria-current');
+        if (currentTab === 'terms') tabTerms.setAttribute('aria-current', 'page'); else tabTerms.removeAttribute('aria-current');
+        if (currentTab === 'deletion') tabDeletion.setAttribute('aria-current', 'page'); else tabDeletion.removeAttribute('aria-current');
 
         // Textos de pestañas según idioma
         document.getElementById('labelTabPrivacy').innerText = data.privacy[currentLang].tabName;
@@ -1456,9 +1778,7 @@
         document.getElementById('labelTabDeletion').innerText = data.deletion[currentLang].tabName;
 
         const currentData = data[currentTab][currentLang];
-        const icon = data[currentTab].icon;
 
-        document.getElementById('headerIcon').innerText = icon;
         document.getElementById('mainTitle').innerText = resolveText(currentData.title);
         document.getElementById('updatedText').innerHTML = resolveText(currentData.updated);
 
@@ -1480,7 +1800,7 @@
         currentData.highlights.forEach(h => {
             const card = document.createElement('div');
             card.className = 'highlight-card';
-            card.innerHTML = `<h3>${h.icon} ${resolveText(h.title)}</h3><p>${resolveText(h.desc)}</p>`;
+            card.innerHTML = `<h3><span class="icon-pill" aria-hidden="true">${h.icon}</span><span>${resolveText(h.title)}</span></h3><p>${resolveText(h.desc)}</p>`;
             hlBox.appendChild(card);
         });
 
@@ -1490,7 +1810,7 @@
         currentData.sections.forEach(s => {
             const card = document.createElement('section');
             card.className = 'section-card';
-            let html = `<h2>${s.icon} ${resolveText(s.title)}</h2><p>${resolveText(s.text)}</p>`;
+            let html = `<h2><span class="icon-pill icon-pill-md" aria-hidden="true">${s.icon}</span><span>${resolveText(s.title)}</span></h2><p>${resolveText(s.text)}</p>`;
             if (s.list) {
                 html += '<ul>';
                 s.list.forEach(item => {
